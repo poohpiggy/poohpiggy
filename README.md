@@ -78,5 +78,3 @@
 | **ThinkPad L13 Gen 2** · Core i5-1135G7 / 16GB RAM | Testing on the go and remote access to my main desktop. |
 
 </details>
-
-I also keep a fork of [seewoGeekWiki](https://github.com/poohpiggy/seewoGeekWiki).
