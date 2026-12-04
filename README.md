@@ -38,7 +38,7 @@
 
 **[RedMagicEMU](https://github.com/poohpiggy/RedMagicEMU)** runs stock REDMAGIC NX809J firmware inside Android. Lately I've been working on graphics, camera support, and compatibility between the guest and host.
 
-[Download APK](https://github.com/poohpiggy/RedMagicEMU/releases/download/0.7.0-beta/RedMagicEMU-0.7.0-beta.apk) · [0.7.0-beta release notes](https://github.com/poohpiggy/RedMagicEMU/releases/tag/0.7.0-beta) · [Firmware](https://github.com/poohpiggy/RedMagicEMU-NX809J-VM/releases/tag/11.0.21mr)
+[Download APK](https://github.com/poohpiggy/RedMagicEMU/releases/download/0.7.2-beta/RedMagicEMU-0.7.2-beta.apk) · [0.7.2-beta release notes](https://github.com/poohpiggy/RedMagicEMU/releases/tag/0.7.2-beta) · [Firmware](https://github.com/poohpiggy/RedMagicEMU-NX809J-VM/releases/tag/11.0.21mr)
 
 ### ROMs adapted for AE
 
@@ -59,6 +59,7 @@
 
 ### Tools and a game
 
+- **[TencentADP2API](https://github.com/poohpiggy/TencentADP2API)** — Turns a Tencent ADP (education edition) agent into an OpenAI-compatible endpoint. Streaming, reasoning output, and text-level tool-call bridging.
 - **[ThinkPad Maintenance Utilities Kit](https://github.com/poohpiggy/ThinkPad-Maintenance-Utilities-Kit)** — Maintenance utilities for a board replacement, a bilingual guide, EFI notes, and a read-only Windows checker.
 - **[AutoTouchPadCtrl](https://github.com/poohpiggy/AutoTouchPadCtrl)** — Turns off the touchpad when a Chromebook running Windows is folded into tablet mode.
 - **[WTUMC](https://poohpiggy.github.io/wtumc/)** — A small Ren’Py visual novel you can play in your browser.
