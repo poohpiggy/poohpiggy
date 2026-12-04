@@ -40,6 +40,10 @@
 
 [Download APK](https://github.com/poohpiggy/RedMagicEMU/releases/download/0.7.2-beta/RedMagicEMU-0.7.2-beta.apk) · [0.7.2-beta release notes](https://github.com/poohpiggy/RedMagicEMU/releases/tag/0.7.2-beta) · [Firmware](https://github.com/poohpiggy/RedMagicEMU-NX809J-VM/releases/tag/11.0.21mr)
 
+**[TencentADP2API](https://github.com/poohpiggy/TencentADP2API)** turns a Tencent ADP (education edition) agent into an OpenAI-compatible endpoint. Streaming, reasoning output, and text-level tool-call bridging.
+
+[Source](https://github.com/poohpiggy/TencentADP2API) · [v1.0.0 release](https://github.com/poohpiggy/TencentADP2API/releases/tag/v1.0.0) · [Download](https://github.com/poohpiggy/TencentADP2API/releases/download/v1.0.0/tencent-adp-2api.zip)
+
 ### ROMs adapted for AE
 
 <table>
@@ -59,7 +63,6 @@
 
 ### Tools and a game
 
-- **[TencentADP2API](https://github.com/poohpiggy/TencentADP2API)** — Turns a Tencent ADP (education edition) agent into an OpenAI-compatible endpoint. Streaming, reasoning output, and text-level tool-call bridging.
 - **[ThinkPad Maintenance Utilities Kit](https://github.com/poohpiggy/ThinkPad-Maintenance-Utilities-Kit)** — Maintenance utilities for a board replacement, a bilingual guide, EFI notes, and a read-only Windows checker.
 - **[AutoTouchPadCtrl](https://github.com/poohpiggy/AutoTouchPadCtrl)** — Turns off the touchpad when a Chromebook running Windows is folded into tablet mode.
 - **[WTUMC](https://poohpiggy.github.io/wtumc/)** — A small Ren’Py visual novel you can play in your browser.
