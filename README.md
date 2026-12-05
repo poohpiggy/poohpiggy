@@ -42,7 +42,7 @@
 
 **[TencentADP2API](https://github.com/poohpiggy/TencentADP2API)** turns a Tencent ADP (education edition) agent into an OpenAI-compatible endpoint. Streaming, reasoning output, and text-level tool-call bridging.
 
-[Source](https://github.com/poohpiggy/TencentADP2API) · [v1.0.0 release](https://github.com/poohpiggy/TencentADP2API/releases/tag/v1.0.0) · [Download](https://github.com/poohpiggy/TencentADP2API/releases/download/v1.0.0/tencent-adp-2api.zip)
+[Source](https://github.com/poohpiggy/TencentADP2API) · [v1.0.2 release](https://github.com/poohpiggy/TencentADP2API/releases/tag/v1.0.2) · [Download](https://github.com/poohpiggy/TencentADP2API/releases/download/v1.0.2/tencent-adp-2api-v1.0.2.zip)
 
 ### ROMs adapted for AE
 
