@@ -28,6 +28,7 @@
   <img src="https://img.shields.io/badge/WSL-282038?style=for-the-badge&amp;logo=linux&amp;logoColor=white" alt="WSL" height="28" />
   <img src="https://img.shields.io/badge/Android-27634c?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Android" height="28" />
   <img src="https://img.shields.io/badge/C-3c4e7e?style=for-the-badge&amp;logo=c&amp;logoColor=white" alt="C" height="28" />
+  <img src="https://img.shields.io/badge/C%2B%2B-3c4e7e?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" alt="C++" height="28" />
   <img src="https://img.shields.io/badge/Python-254a83?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" height="28" />
   <img src="https://img.shields.io/badge/PowerShell-5342a3?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBmaWxsPSIjZmZmZmZmIj48dGl0bGU%2BUG93ZXJTaGVsbDwvdGl0bGU%2BPHBhdGggZD0iTTIzLjE4MSAyLjk3NGMuNTY4IDAgLjkyMy40NjMuNzkyIDEuMDM1bC0zLjY1OSAxNS45ODJjLS4xMy41NzItLjY5NyAxLjAzNS0xLjI2NSAxLjAzNUguODE5Yy0uNTY4IDAtLjkyMy0uNDYzLS43OTItMS4wMzVMMy42ODYgNC4wMDljLjEzLS41NzIuNjk3LTEuMDM1IDEuMjY1LTEuMDM1em0tOC4zNzUgOS4zNDZjLjI1MS0uMzk0LjIyNy0uOTA1LS4wOS0xLjI0M0w5LjEyMiA1LjEyNWMtLjM4LS40MDQtMS4wMzctLjQwNy0xLjQ2Ni0uMDAzLS40MjkuNDAyLS40NjggMS4wNTYtLjA4OCAxLjQ2bDQuNjYyIDQuOTZ2LjExbC03LjQyIDUuMzc0Yy0uNDUuMzI3LS41MzMuOTc3LS4xODcgMS40NTMuMzQ2LjQ3Ni45OTEuNTk3IDEuNDQuMjdsOC4yMjktNS45MWMuMjgtLjE5Ni40MzgtLjM2NS41MTQtLjUyem0tMi43OTYgNC4zOTlhLjkyOC45MjggMCAwMC0uOTM0LjkyM2MwIC41MS40MTguOTIzLjkzNC45MjNoNC40MzNhLjkyOC45MjggMCAwMC45MzQtLjkyMy45MjguOTI4IDAgMDAtLjkzNC0uOTIzeiIgLz48L3N2Zz4%3D" alt="PowerShell" height="28" />
 </p>
@@ -40,9 +41,14 @@
 
 [Download APK](https://github.com/poohpiggy/RedMagicEMU/releases/download/0.7.2-beta/RedMagicEMU-0.7.2-beta.apk) · [0.7.2-beta release notes](https://github.com/poohpiggy/RedMagicEMU/releases/tag/0.7.2-beta) · [Firmware](https://github.com/poohpiggy/RedMagicEMU-NX809J-VM/releases/tag/11.0.21mr)
 
-**[TencentADP2API](https://github.com/poohpiggy/TencentADP2API)** turns a Tencent ADP (education edition) agent into an OpenAI-compatible endpoint. Streaming, reasoning output, and text-level tool-call bridging.
+**[TencentADP2API](https://github.com/poohpiggy/TencentADP2API)** turns a Tencent ADP (education edition) agent into an OpenAI-compatible endpoint. Streaming, reasoning output, text-level tool-call bridging, and several app keys routed through one port.
 
-[Source](https://github.com/poohpiggy/TencentADP2API) · [v1.0.2 release](https://github.com/poohpiggy/TencentADP2API/releases/tag/v1.0.2) · [Download](https://github.com/poohpiggy/TencentADP2API/releases/download/v1.0.2/tencent-adp-2api-v1.0.2.zip)
+[Source](https://github.com/poohpiggy/TencentADP2API) · [v1.0.6 release](https://github.com/poohpiggy/TencentADP2API/releases/tag/v1.0.6) · [Download](https://github.com/poohpiggy/TencentADP2API/releases/download/v1.0.6/tencent-adp-2api-v1.0.6.zip)
+
+### Windhawk mods
+
+- **[Fix Task Manager Startup App Names](https://github.com/poohpiggy/windhawk-mods/blob/main/mods/taskmgr-startup-names.wh.cpp)** — Windows 11 Task Manager shows raw `.exe` filenames and an empty Publisher for Win32 apps on the first open of the Startup apps page. The mod waits briefly for the background file-info read so the real names show up immediately, without touching the registry. Merged into the Windhawk collection.
+- **[New Outlook Patcher](https://github.com/poohpiggy/windhawk-mods/blob/feat/new-outlook-patcher/mods/new-outlook-patcher.wh.cpp)** — Removes the email list ad, OneDrive banner, ad panels, tips and sidebar / title-bar promotions in New Outlook (`olk.exe`), and opens WebView2 DevTools with F12. A port of NewOutlookPatcher into a single Windhawk mod, with no .NET and no registry changes. [PR open](https://github.com/ramensoftware/windhawk-mods/pull/8868).
 
 ### ROMs adapted for AE
 
@@ -61,8 +67,9 @@
 </tr>
 </table>
 
-### Tools and a game
+### Tools, contributions and a game
 
+- **[ASoftware iOS for Android](https://github.com/alpersamur3/asoft-ios-android)** — Moved the app's hard-coded UI text into `strings.xml` across the setup, settings, logs, credits, port-request and guest screens so it can be translated. Five PRs merged.
 - **[ThinkPad Maintenance Utilities Kit](https://github.com/poohpiggy/ThinkPad-Maintenance-Utilities-Kit)** — Maintenance utilities for a board replacement, a bilingual guide, EFI notes, and a read-only Windows checker.
 - **[AutoTouchPadCtrl](https://github.com/poohpiggy/AutoTouchPadCtrl)** — Turns off the touchpad when a Chromebook running Windows is folded into tablet mode.
 - **[WTUMC](https://poohpiggy.github.io/wtumc/)** — A small Ren’Py visual novel you can play in your browser.
