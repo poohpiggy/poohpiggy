@@ -47,7 +47,7 @@
 
 ### Windhawk mods
 
-- **[Fix Task Manager Startup App Names](https://github.com/poohpiggy/windhawk-mods/blob/main/mods/taskmgr-startup-names.wh.cpp)** — Windows 11 Task Manager shows raw `.exe` filenames and an empty Publisher for Win32 apps on the first open of the Startup apps page. The mod waits briefly for the background file-info read so the real names show up immediately, without touching the registry. Merged into the Windhawk collection.
+- **[Fix Task Manager Startup App Names](https://github.com/ramensoftware/windhawk-mods/blob/main/mods/taskmgr-startup-names.wh.cpp)** — Windows 11 Task Manager shows raw `.exe` filenames and an empty Publisher for Win32 apps on the first open of the Startup apps page. The mod waits briefly for the background file-info read so the real names show up immediately, without touching the registry. Merged into the Windhawk collection.
 - **[New Outlook Patcher](https://github.com/poohpiggy/windhawk-mods/blob/feat/new-outlook-patcher/mods/new-outlook-patcher.wh.cpp)** — Removes the email list ad, OneDrive banner, ad panels, tips and sidebar / title-bar promotions in New Outlook (`olk.exe`), and opens WebView2 DevTools with F12. A port of NewOutlookPatcher into a single Windhawk mod, with no .NET and no registry changes. [PR open](https://github.com/ramensoftware/windhawk-mods/pull/8868).
 
 ### ROMs adapted for AE
