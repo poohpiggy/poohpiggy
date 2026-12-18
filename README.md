@@ -48,7 +48,7 @@
 ### Windhawk mods
 
 - **[Fix Task Manager Startup App Names](https://github.com/ramensoftware/windhawk-mods/blob/main/mods/taskmgr-startup-names.wh.cpp)** — Windows 11 Task Manager shows raw `.exe` filenames and an empty Publisher for Win32 apps on the first open of the Startup apps page. The mod waits briefly for the background file-info read so the real names show up immediately, without touching the registry. Merged into the Windhawk collection.
-- **[New Outlook Patcher](https://github.com/ramensoftware/windhawk-mods/blob/main/mods/new-outlook-patcher.wh.cpp)** — Removes the email list ad, OneDrive banner, ad panels, tips and sidebar / title-bar promotions in New Outlook (`olk.exe`), and opens WebView2 DevTools with F12. A port of NewOutlookPatcher into a single Windhawk mod, with no .NET and no registry changes. Merged into the Windhawk collection.
+- **[New Outlook Patcher](https://github.com/ramensoftware/windhawk-mods/blob/main/mods/new-outlook-patcher.wh.cpp)** — Removes the email list ad, OneDrive banner, ad panels, tips and sidebar / title-bar promotions in New Outlook (`olk.exe`), and opens WebView2 DevTools with F12. A port of NewOutlookPatcher into a single Windhawk mod, with no .NET and no registry changes. Merged into the Windhawk collection. The same cleanup is available for Outlook on the Web as a companion [userscript](https://github.com/poohpiggy/NewOutlookPatcher-Userscript) (Tampermonkey / Violentmonkey, 12 toggleable rules).
 
 ### ROMs adapted for AE
 
@@ -69,7 +69,6 @@
 
 ### Tools, contributions and a game
 
-- **[New Outlook Patcher Userscript](https://github.com/poohpiggy/NewOutlookPatcher-Userscript)** — A lightweight userscript (Tampermonkey / Violentmonkey) for Outlook on the Web that removes the email list ad, OneDrive banner, ad panels, tips popups and sidebar / header promotions. 12 rules, each toggleable from the userscript manager menu. [Install](https://raw.githubusercontent.com/poohpiggy/NewOutlookPatcher-Userscript/main/new-outlook-patcher.user.js).
 - **[ASoftware iOS for Android](https://github.com/alpersamur3/asoft-ios-android)** — Moved the app's hard-coded UI text into `strings.xml` across the setup, settings, logs, credits, port-request and guest screens so it can be translated. Five PRs merged.
 - **[ThinkPad Maintenance Utilities Kit](https://github.com/poohpiggy/ThinkPad-Maintenance-Utilities-Kit)** — Maintenance utilities for a board replacement, a bilingual guide, EFI notes, and a read-only Windows checker.
 - **[AutoTouchPadCtrl](https://github.com/poohpiggy/AutoTouchPadCtrl)** — Turns off the touchpad when a Chromebook running Windows is folded into tablet mode.
@@ -83,6 +82,6 @@
 | **Main desktop** · Ryzen 7 9800X3D / RTX 3080 10GB / 32GB RAM | Development and running projects, mostly in WSL. |
 | **NAS / Minecraft server** · Core i5-14450HX / 32GB RAM | Hosting agents and bots, plus a Minecraft server. |
 | **Redmi K80** · Snapdragon 8 Gen 3 / 16GB RAM / 512GB storage | Everyday phone and AE virtual machine testing. |
-| **ThinkPad L13 Gen 2** · Core i5-1135G7 / 16GB RAM | Testing on the go and remote access to my main desktop. |
+| **ThinkPad S2 Gen 6a** · Ryzen 5 5650U / 16GB RAM / 256GB storage | Testing on the go and remote access to my main desktop. |
 
 </details>
