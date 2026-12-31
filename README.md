@@ -18,7 +18,7 @@
   </a>
   <!-- most-downloads:start -->
   <a href="https://github.com/poohpiggy/AE0.0.0.3-HyperOS4-Repair/releases">
-    <img src="https://img.shields.io/github/downloads/poohpiggy/AE0.0.0.3-HyperOS4-Repair/total?style=for-the-badge&amp;logo=github&amp;label=Most+Downloads&amp;labelColor=282038&amp;color=65479e" alt="Most downloads: AE0.0.0.3-HyperOS4-Repair" height="28" />
+    <img src="https://img.shields.io/github/downloads/poohpiggy/AE0.0.0.3-HyperOS4-Repair/total?style=for-the-badge&amp;logo=github&amp;label=Most+Downloads&amp;labelColor=282038&amp;color=65479e&amp;cb=2" alt="Most downloads: AE0.0.0.3-HyperOS4-Repair" height="28" />
   </a>
   <!-- most-downloads:end -->
 </p>
